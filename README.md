@@ -18,3 +18,13 @@ Get
 
 Delete
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/10a1d96f-98f6-4e28-bd71-ea371486a292" />
+
+Post 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/febe7482-ab5b-469d-b9b0-ee52dfa3e3cb" />
+
+Get 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/1839e4af-d2fd-4106-9401-6cd878ba09e2" />
+
+Put
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/d5aa97a1-fdb4-4fab-9f4e-5ecc86179c9d" />
+
